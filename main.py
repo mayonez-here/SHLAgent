@@ -111,7 +111,7 @@ async def call_llm(messages: list[dict]) -> str:
     body = {
         "system_instruction": {"parts": [{"text": FULL_SYSTEM}]},
         "contents": gemini_contents,
-        "generationConfig": {"maxOutputTokens": 1024, "temperature": 0.2},
+        "generationConfig": {"maxOutputTokens": 2048, "temperature": 0.2},
     }
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent?key={GEMINI_API_KEY}"
 
